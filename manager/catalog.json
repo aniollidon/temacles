@@ -371,15 +371,6 @@
       "end": null
     },
     {
-      "id": "eb078aab5f3d4b93a0547b10c9b8c6b1",
-      "artist": "Companyia Elèctrica Dharma",
-      "title": "L’ou com balla",
-      "year": 1976,
-      "videoId": "tyCcCDih_bo",
-      "start": null,
-      "end": null
-    },
-    {
       "id": "0992866852f04d909d64d3955f916746",
       "artist": "Uc",
       "title": "Flors de baladre",
@@ -970,6 +961,87 @@
       "title": "La marina sta morena",
       "year": 2024,
       "videoId": "WakP10DXiD0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b8a951b7b20c4d9c91c6f81dfb68478d",
+      "artist": "Esquirols",
+      "title": "Torna, torna Serrallonga",
+      "year": 1980,
+      "videoId": "CVaKFL5m7y0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "a647feb449cb43a89ec3d768ced5cb5f",
+      "artist": "Esquirols",
+      "title": "Fent camí",
+      "year": 1975,
+      "videoId": "qTBnkntBfCY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "635af7d9080c4ca08c9f3b2ca8aefd2f",
+      "artist": "Esquirols",
+      "title": "Arrels",
+      "year": 1975,
+      "videoId": "frkL3w1cPOo",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b0c9a99a7dc24630b5892f9b55a7ae16",
+      "artist": "Sangtraït",
+      "title": "El vol de l’home ocell",
+      "year": 1988,
+      "videoId": "4_hhPaxMlTQ",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "6561538454214074925faab302cd0612",
+      "artist": "Umpah-Pah",
+      "title": "La Cachimba i els Rostolls d’Angelina",
+      "year": 1991,
+      "videoId": "o5qg-ewA1PI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "6ff182fb685d497e80cf455467d9b856",
+      "artist": "N’Gai N’Gai",
+      "title": "Pol petit",
+      "year": 1992,
+      "videoId": "h9quxQBPoZY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8152b07c97b743c285346aa9302d700d",
+      "artist": "Svetlana i Alosa",
+      "title": "Aseregé",
+      "year": 2025,
+      "videoId": "0bISxhy2O_4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "52ebf69799ad40f3bea2dbba430d160e",
+      "artist": "Companyia Elèctrica Dharma",
+      "title": "La presó del rei de França",
+      "year": 1994,
+      "videoId": "k01H8C5YcoM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9d05c9646b3d4631ad1ea73da9e0dc6b",
+      "artist": "Sílvia Pérez Cruz",
+      "title": "Vestida de nit",
+      "year": 2017,
+      "videoId": "bUB9_3KmXcA",
       "start": null,
       "end": null
     }
