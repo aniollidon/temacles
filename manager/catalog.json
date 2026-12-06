@@ -417,9 +417,9 @@
     },
     {
       "id": "2fc5451eb6684158b105981b5a8b3b78",
-      "artist": "Havanera popular",
+      "artist": "Josep Lluís Ortega",
       "title": "El meu avi",
-      "year": 1978,
+      "year": 1968,
       "videoId": "xGT2yCu2Wpo",
       "start": null,
       "end": null
@@ -1042,6 +1042,213 @@
       "title": "Vestida de nit",
       "year": 2017,
       "videoId": "bUB9_3KmXcA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ff5de0484a2d45f49d0eaa8b9424d786",
+      "artist": "Pau Riba i Orchestra Fireluche",
+      "title": "Nina de miraguano",
+      "year": 2013,
+      "videoId": "Zu4CoOPc3Ao",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "05b8676887104f87af261c85cdcbc1b8",
+      "artist": "Els Catarres",
+      "title": "Vull estar amb tu",
+      "year": 2013,
+      "videoId": "zkdSEORQSnA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8058ea0c00cd45c7bbdc8d122f7d45af",
+      "artist": "Els Pets",
+      "title": "Vine a la festa",
+      "year": 1995,
+      "videoId": "93pC3g8rglE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "3ac4ca2c0529428698373023ad045ec9",
+      "artist": "Sergio Dalma i l’Escolania de Montserrat",
+      "title": "Em dones força",
+      "year": 2011,
+      "videoId": "TH2HqnsrJv0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9ec33ed498cb4d1ebd9f2f0792b0bd73",
+      "artist": "Plats Bruts",
+      "title": "La rumba del mango",
+      "year": 2001,
+      "videoId": "IM-ZVd7RMwI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f2619dcfc23d4b79b53dd524d4b5d525",
+      "artist": "Maria Arnal i Marcel Bagés",
+      "title": "A la vida",
+      "year": 2017,
+      "videoId": "JN4iTG491eI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7f6346cce3da4d38a08fddf78d49cfa4",
+      "artist": "Pirat’s Sound Sistema",
+      "title": "Digues què faràs",
+      "year": 2007,
+      "videoId": "GWePGxaZ4AE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "5dc6648f92a2452b8ad36711464e7098",
+      "artist": "La Gossa Sorda",
+      "title": "Camals mullats",
+      "year": 2008,
+      "videoId": "qVS27dxTS7I",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "d805260c69f6445089a0c523b2d5897a",
+      "artist": "Dàmaris Gelabert",
+      "title": "Els mosquits",
+      "year": 2001,
+      "videoId": "4jVSaapPujY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8c391bbbf86d46219050e82fbcab49a8",
+      "artist": "Roleguita & Boquerón feat. Marçal i Arlet",
+      "title": "Sota l’aigua",
+      "year": 2017,
+      "videoId": "pkUzeFKuyHY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "87376f1ac088477e8a99fd189ce3b433",
+      "artist": "Manel",
+      "title": "Benvolgut",
+      "year": 2011,
+      "videoId": "irrPUyetKoA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "c0f26082947b4b70b167cd2a68b3b91e",
+      "artist": "El Pony Pisador",
+      "title": "Tot és part de ser un pirata",
+      "year": 2016,
+      "videoId": "S67Ic1XJ3mE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9ae861fc3eba4efe93b9757f76a7afae",
+      "artist": "El Pony Pisador",
+      "title": "El meu pare és un formatge",
+      "year": 2021,
+      "videoId": "RdwPJ7DdL6E",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "5694fb845bac4e59bc316bb20bc03d7e",
+      "artist": "Joan Manuel Serrat",
+      "title": "Me’n vaig a peu",
+      "year": 1966,
+      "videoId": "M_bhB6vjOB0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ccdde6555da24e229e338418be4739da",
+      "artist": "Lluís Llach",
+      "title": "Que tinguem sort",
+      "year": 1974,
+      "videoId": "3yMS-c1nSF4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9892d9f19b964be6aa25c2a7fa52e05b",
+      "artist": "Gato Pérez",
+      "title": "Rumba de Barcelona",
+      "year": 1978,
+      "videoId": "b0jenna0FEc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "09c9bee98a234a738521e0f9452403ab",
+      "artist": "Antònia Font",
+      "title": "Darrera una revista",
+      "year": 2006,
+      "videoId": "JK6QqZPUfWI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7f22ee28fbf24c559c36e134d0e9ee13",
+      "artist": "Els Catarres",
+      "title": "Fins que arribi l’alba",
+      "year": 2018,
+      "videoId": "Z5LVw2abUlw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ce8471471ff14ee7970c4dfaa22283a0",
+      "artist": "Txarango",
+      "title": "Músic de carrer",
+      "year": 2014,
+      "videoId": "gDaU6T6txVQ",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "e720baee42a04e2fbf3a43a30105a0a7",
+      "artist": "Els Amics de les Arts",
+      "title": "Jean-Luc",
+      "year": 2010,
+      "videoId": "A3Yl3Fsj7tw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "be271975dc2f424a873cc3ebf5164ed4",
+      "artist": "Els Amics de les Arts",
+      "title": "4-3-3",
+      "year": 2009,
+      "videoId": "0W7qckLTAvM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "1f05b54755a9400ab71a0e896f9ed2b7",
+      "artist": "The Tyets",
+      "title": "Olívia",
+      "year": 2023,
+      "videoId": "G3rql0y9Sv8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "df6ff0deb4404c84bc0b1984647ea70b",
+      "artist": "Triquell",
+      "title": "Jugular",
+      "year": 2022,
+      "videoId": "HekwACr4CHc",
       "start": null,
       "end": null
     }
