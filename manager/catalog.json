@@ -66,7 +66,7 @@
     },
     {
       "id": "053e91010e0a48b1a1f8d9d22c7830bd",
-      "artist": "Salomé / Raimon",
+      "artist": "Salomé",
       "title": "Se’n va anar",
       "year": 1963,
       "videoId": "yDjLihyvQW4",
@@ -482,7 +482,7 @@
       "id": "f089ec1c5ee94a1aa5cbb4a114fdd7df",
       "artist": "Sau",
       "title": "Boig per tu",
-      "year": 1989,
+      "year": 1990,
       "videoId": "5ExwjQo3z6w",
       "start": null,
       "end": null
@@ -572,7 +572,7 @@
       "id": "2b2d33bb4fb5441b92d0327c8a298288",
       "artist": "Obrint Pas",
       "title": "La flama",
-      "year": 1997,
+      "year": 2004,
       "videoId": "lLU7Ej4zxlk",
       "start": null,
       "end": null
@@ -588,9 +588,9 @@
     },
     {
       "id": "a208bfc4afec40939c0e47ca236698e4",
-      "artist": "Gossos",
+      "artist": "Gossos i Dani Macaco",
       "title": "Corren",
-      "year": 1998,
+      "year": 2007,
       "videoId": "9aBdghL5Qws",
       "start": null,
       "end": null
@@ -599,7 +599,7 @@
       "id": "1726d774b0b44367bfabcffc1f104ec6",
       "artist": "Lax’n’Busto",
       "title": "Llença’t",
-      "year": 1999,
+      "year": 2000,
       "videoId": "0PESwSqJvuE",
       "start": null,
       "end": null
@@ -626,7 +626,7 @@
       "id": "a5a2e42d0c964a2a8c6a4166ac384d3a",
       "artist": "Antònia Font",
       "title": "Alegria",
-      "year": 2004,
+      "year": 2002,
       "videoId": "9E5ah27Ipvw",
       "start": null,
       "end": null
@@ -662,8 +662,8 @@
       "id": "de3dd4c4fa314e6abf1c708c368c0296",
       "artist": "Txarango",
       "title": "Compta amb mi",
-      "year": 2009,
-      "videoId": "U19TQhm4dyM",
+      "year": 2014,
+      "videoId": "uIKAukcBPDk",
       "start": null,
       "end": null
     },
@@ -743,7 +743,7 @@
       "id": "5cf99769ce994a9991e39c3c4f76dc02",
       "artist": "Txarango",
       "title": "Una lluna a l’aigua",
-      "year": 2012,
+      "year": 2017,
       "videoId": "BeH2eH9iPw4",
       "start": null,
       "end": null
@@ -752,16 +752,16 @@
       "id": "69fd544953f94be69b74ce2ff23b3a99",
       "artist": "Els Amics de les Arts",
       "title": "Louisiana o els camps de cotó",
-      "year": 2014,
+      "year": 2012,
       "videoId": "wOOY1cLH7F8",
       "start": null,
       "end": null
     },
     {
       "id": "d9ec3029f4604938bddf9c658e6c089b",
-      "artist": "Oques Grasses",
+      "artist": "Oques Grasses i Rita Payés",
       "title": "La gent que estimo",
-      "year": 2014,
+      "year": 2021,
       "videoId": "yGO3UPPuVKs",
       "start": null,
       "end": null
@@ -770,7 +770,7 @@
       "id": "1aeda06745d24812bed7690b058a27ae",
       "artist": "Blaumut",
       "title": "Pa amb oli i sal",
-      "year": 2015,
+      "year": 2012,
       "videoId": "Hkc5piclElg",
       "start": null,
       "end": null
@@ -788,7 +788,7 @@
       "id": "6cfd0aaa0151408b8a2f2113cee6b773",
       "artist": "Blaumut",
       "title": "Bicicletes",
-      "year": 2016,
+      "year": 2012,
       "videoId": "2Dv4bBSQ_7A",
       "start": null,
       "end": null
@@ -797,14 +797,14 @@
       "id": "03881ff103274ba0b875139e38fe1542",
       "artist": "Txarango",
       "title": "Quan tot s’enlaira",
-      "year": 2017,
+      "year": 2012,
       "videoId": "HtHpbJTEVS0",
       "start": null,
       "end": null
     },
     {
       "id": "92563a5bc2d94e6596121b39feefddb7",
-      "artist": "Txarango",
+      "artist": "Txarango i Jarabe de Palo",
       "title": "Mil ocells",
       "year": 2017,
       "videoId": "3A0vqg1WuhI",
@@ -815,8 +815,8 @@
       "id": "177a406a7fbc402490db189ce112c9b1",
       "artist": "Miki Núñez",
       "title": "Escriurem",
-      "year": 2018,
-      "videoId": "BiE5Uhaoqz8",
+      "year": 2019,
+      "videoId": "PoGFiOjfQvY",
       "start": null,
       "end": null
     },
@@ -851,7 +851,7 @@
       "id": "3222acae1028465b8038f054674eb98b",
       "artist": "Suu",
       "title": "Tant de bo",
-      "year": 2021,
+      "year": 2019,
       "videoId": "x3a3MYOXDaQ",
       "start": null,
       "end": null
@@ -1220,7 +1220,7 @@
       "id": "e720baee42a04e2fbf3a43a30105a0a7",
       "artist": "Els Amics de les Arts",
       "title": "Jean-Luc",
-      "year": 2010,
+      "year": 2009,
       "videoId": "A3Yl3Fsj7tw",
       "start": null,
       "end": null
@@ -1249,6 +1249,1041 @@
       "title": "Jugular",
       "year": 2022,
       "videoId": "HekwACr4CHc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f068cd80da84465498a2e0bda6425991",
+      "artist": "Buhos",
+      "title": "Volcans",
+      "year": 2018,
+      "videoId": "uKQlPO3wY0E",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "2c389723b6ea4d648b9eb8753e3da636",
+      "artist": "Stay Homas i Oques Grasses",
+      "title": "The bright side",
+      "year": 2020,
+      "videoId": "w5Z8R15xxVQ",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "3b3ea5141b7a464faad1ebf6c3d4deff",
+      "artist": "Oques Grasses",
+      "title": "In the night",
+      "year": 2019,
+      "videoId": "mj1ycQOY77o",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "401b3a1c8818445589888088067b5376",
+      "artist": "31 FAM",
+      "title": "Sincero",
+      "year": 2017,
+      "videoId": "4veE4RjtUbs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "db023ee95e074934afeed546f1c441b8",
+      "artist": "Oques Grasses",
+      "title": "Elefants",
+      "year": 2021,
+      "videoId": "ksLd3Tm_uLs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "78a4f17a1a074321abafa0f1e5211ebf",
+      "artist": "31 FAM",
+      "title": "Valentina",
+      "year": 2018,
+      "videoId": "v3qaY6W6oQM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "cb942ccf8cb6460faf8b63f90a7cf043",
+      "artist": "Zoo",
+      "title": "Ventiladors",
+      "year": 2017,
+      "videoId": "lZU_V1GhuVU",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "c6521ecee9c846ffb3793ad96e35b7c4",
+      "artist": "Zoo",
+      "title": "Tobogan",
+      "year": 2021,
+      "videoId": "Es4u6GrV7hw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "36433972d06a4ca2a05d71e26ade4805",
+      "artist": "Teràpia de Shock",
+      "title": "Sense tu",
+      "year": 2008,
+      "videoId": "x_Zd3KoEtRk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "65c307f78f044b4ea46105e690a40c7f",
+      "artist": "Oques Grasses",
+      "title": "Sta guai",
+      "year": 2019,
+      "videoId": "QgrSqrGTcKw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "334f529d38c74e1ba4748e6fe3f76f5d",
+      "artist": "The Tyets",
+      "title": "Bailoteo",
+      "year": 2022,
+      "videoId": "51-gTnpKi3M",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ce46dbe04cbe4c6aae059a456ef837af",
+      "artist": "Doctor Prats",
+      "title": "Caminem lluny",
+      "year": 2018,
+      "videoId": "9iQwWp3ykRc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "18043e8d75af4ac18553b187efc19af7",
+      "artist": "Txarango",
+      "title": "La dansa del vestit",
+      "year": 2012,
+      "videoId": "Xqw8u2NUlAs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0ee461e75c3c48a3b4382f455226a680",
+      "artist": "Oques Grasses",
+      "title": "Torno a ser jo",
+      "year": 2019,
+      "videoId": "nWQ5ybKRx6c",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "cc13f5af951148d4b76a41f8ca756262",
+      "artist": "Buhos",
+      "title": "Barcelona s’il·lumina",
+      "year": 2016,
+      "videoId": "pQn4GfnQPrE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ea95d29028e642ae8ded449de2c7a1c1",
+      "artist": "La Gossa Sorda",
+      "title": "Esbarzers",
+      "year": 2014,
+      "videoId": "t39XTHvMUYs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "c6b92c582c3d4b0ebd5bff9c301a3858",
+      "artist": "Stay Homas i The Tyets",
+      "title": "La platja",
+      "year": 2023,
+      "videoId": "OFibjRBDiXA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "e4c1eb3b03404c7588e65827a604ebce",
+      "artist": "Zoo",
+      "title": "Estiu",
+      "year": 2014,
+      "videoId": "MI19iKuNeHg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "706764e4dd7548d7aa02402f385c4b71",
+      "artist": "Zoo",
+      "title": "Vull",
+      "year": 2014,
+      "videoId": "PyoPHAQYPFs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "646fca0859874687b0dc4b3459fdddfa",
+      "artist": "Els Catarres",
+      "title": "En peu de guerra",
+      "year": 2015,
+      "videoId": "0khvHCjn0AE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f257a0ae9b3946e7aa42ebc01cb01486",
+      "artist": "Bad Gyal, Fakeguido i El Guincho",
+      "title": "Yo Sigo Iual",
+      "year": 2018,
+      "videoId": "yfA4ovNjPls",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0a554bf4fd7b420fa8d18cff91a86cf8",
+      "artist": "Doctor Prats",
+      "title": "Les nits no moren mai",
+      "year": 2017,
+      "videoId": "H32PBQ0FoD4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "02bc435a792b41c5bb3c3c2e98085ca5",
+      "artist": "Manel",
+      "title": "Ai, Dolors",
+      "year": 2008,
+      "videoId": "QUU_QC0iNi0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "d980bbeb9f0a494a9148f68f26dfa824",
+      "artist": "Txarango, Gemma Humet, Aspencat, Cesk Freixas, Les Kol·lontai i Ascensa Furore",
+      "title": "Agafant l’horitzó",
+      "year": 2017,
+      "videoId": "e2pEx7PAb30",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "49465c376734480e8d2275a782861f3b",
+      "artist": "Oques Grasses",
+      "title": "Petar-ho",
+      "year": 2021,
+      "videoId": "Nh-Socoh4zI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b9ec8ced3c4e40b881b1b8ea15b790f6",
+      "artist": "Aspencat",
+      "title": "Quan caminàvem",
+      "year": 2013,
+      "videoId": "397ldCGW1p8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "42eccdf8986d4885b937acdd57c3a2f6",
+      "artist": "Figa Flawas",
+      "title": "Mussegu",
+      "year": 2023,
+      "videoId": "9m4aZGHFBik",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "530304298249428288ad62c1ab316c94",
+      "artist": "Mushkaa, Bad Gyal i Bexnil",
+      "title": "SexeSexy",
+      "year": 2024,
+      "videoId": "5bdsZjgMOLY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "4eea271693a54200b814a66075749f40",
+      "artist": "The Tyets",
+      "title": "De l’1 al què",
+      "year": 2022,
+      "videoId": "_8W9mV-WXes",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8096238cfa0a4bc9ac17c8d1e02dc4e4",
+      "artist": "La Fúmiga i The Tyets",
+      "title": "Cap. 2: Havia de Passar",
+      "year": 2020,
+      "videoId": "TSdKSmEOvOM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "992e00f03c0d4edfb8a18493fabf8874",
+      "artist": "31 FAM",
+      "title": "Nens del barri",
+      "year": 2021,
+      "videoId": "m9JJ8UnesJY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b2835173289f4851bbe4aaf310aed8e5",
+      "artist": "Doctor Prats",
+      "title": "Tu fas",
+      "year": 2018,
+      "videoId": "toOzyYzCU2g",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "37d291de1ecd4717acd591a4383482db",
+      "artist": "La Fúmiga, El Diluvi i VaDeBo",
+      "title": "Mediterrània",
+      "year": 2018,
+      "videoId": "AQcRLOhO3Ng",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "075919a4870b41178c6be691207ecba2",
+      "artist": "Oques Grasses i Stay Homas",
+      "title": "Wake Up",
+      "year": 2021,
+      "videoId": "pjKf__kPTsg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f35ce7102a4343549dba6881bfa68665",
+      "artist": "Manel",
+      "title": "Aniversari",
+      "year": 2011,
+      "videoId": "HdakJQth7Sw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "41fb3f28a57040e394904d6f88813a2e",
+      "artist": "Figa Flawas i Mushkaa",
+      "title": "Diabla",
+      "year": 2023,
+      "videoId": "yV0ZtyPDe-E",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "1b0e140c7a1742d3bb038b2e0c7ef159",
+      "artist": "Els Catarres",
+      "title": "Invencibles",
+      "year": 2013,
+      "videoId": "OO3kH9mlEMk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0b49c333e12e41cfb5e957fd31fdffbb",
+      "artist": "Coral Sant Jordi",
+      "title": "Cant del Barça",
+      "year": 1975,
+      "videoId": "ap4ipeOYqJk",
+      "start": 0,
+      "end": 108
+    },
+    {
+      "id": "39ce7cb101724803a89ef3ea6d12abc3",
+      "artist": "Txarango",
+      "title": "A la deriva",
+      "year": 2020,
+      "videoId": "XwBErAJX-Z0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "df97d9bf0ce644968cd0d9498eb28b0b",
+      "artist": "Txarango",
+      "title": "El tren del temps",
+      "year": 2017,
+      "videoId": "udqUG4hDoL0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "4e9b5737029940d083583c26d2416a79",
+      "artist": "Els Catarres",
+      "title": "Rock & roll",
+      "year": 2013,
+      "videoId": "FZv9DOhhDLk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "3936eb1f4bfe49cd901be69f14b456db",
+      "artist": "La Pegatina",
+      "title": "Gat rumberu",
+      "year": 2009,
+      "videoId": "XYKeFkKmSt4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7ee5d0514e1241b4b30a5db945a960b2",
+      "artist": "Ginestà",
+      "title": "Estimar-te com la terra",
+      "year": 2019,
+      "videoId": "9co3Bb7-jy4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0b50c7cdd7c04c389ec10cddbea6f45c",
+      "artist": "Els Amics de les Arts",
+      "title": "Ja no ens passa",
+      "year": 2014,
+      "videoId": "2w0lac4MdDs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9b82b2b8df7f4fe48462c1dec97402d7",
+      "artist": "Txarango",
+      "title": "Tanca els ulls",
+      "year": 2018,
+      "videoId": "W1Lq3rjg8R4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "211968709d424adfba6a6703478216c0",
+      "artist": "Marlena i The Tyets",
+      "title": "Estaré millor demà",
+      "year": 2024,
+      "videoId": "VBXQHkJBRhs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "95a28a95c1934a00ad6c17dc5614fa1a",
+      "artist": "Antònia Font",
+      "title": "Viure sense tu",
+      "year": 1999,
+      "videoId": "Xnuq0dX1ubk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f0f9a12169b64ddea12efe9c62bf62cf",
+      "artist": "The Tyets",
+      "title": "Menorca",
+      "year": 2020,
+      "videoId": "ScB1hjKMrTk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9762a29724a5418b8d43bcd8bb69ab45",
+      "artist": "Oques Grasses",
+      "title": "Cançó de l’aire",
+      "year": 2019,
+      "videoId": "zxLkjV0YpKA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "cdfc45ed36204738a1c2defbc82c9977",
+      "artist": "Oques Grasses",
+      "title": "De Bonesh",
+      "year": 2021,
+      "videoId": "lpTGUFuEOQw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7fa47c00c378453bbe63d23dec400711",
+      "artist": "Oques Grasses",
+      "title": "Inevitable",
+      "year": 2019,
+      "videoId": "NzsKRp7ubao",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "295facd2f9754ccbb8456833ddacef3f",
+      "artist": "Zoo",
+      "title": "Corbelles",
+      "year": 2014,
+      "videoId": "j8JaTlfl5hI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "30f6e15de7d34e198597194c5ecabf26",
+      "artist": "The Tyets i Mushkaa",
+      "title": "El Tonteo",
+      "year": 2023,
+      "videoId": "iX6t5bSXcak",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "858d488674c64ec19f53ce51a2a72f06",
+      "artist": "Txarango",
+      "title": "Tant de bo",
+      "year": 2014,
+      "videoId": "nrfkvYfKqpw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "14f7ec1166c24452915048ee7e09e2d2",
+      "artist": "Txarango i The Cat Empire",
+      "title": "Som foc",
+      "year": 2017,
+      "videoId": "61jNBIMy8_E",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9e12f5320ab840acb30da11d24aace12",
+      "artist": "Figa Flawas",
+      "title": "Que no s’acabi",
+      "year": 2022,
+      "videoId": "g21fcoUkag0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "553c0310825d4970b307402156b81b61",
+      "artist": "Cesk Freixas",
+      "title": "La petita rambla del Poble Sec",
+      "year": 2009,
+      "videoId": "U3-odKCyjio",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "58a61e9b96c04ec3980a2e5c053c69fc",
+      "artist": "Txarango",
+      "title": "Amagada primavera",
+      "year": 2012,
+      "videoId": "rQC-XfJc0K4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "4d08bc6e16b64592bf9c87d25946ad00",
+      "artist": "Zoo i Marala",
+      "title": "Llepolies",
+      "year": 2021,
+      "videoId": "vxMr7Pktb-Y",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8ccb28ab4e464fe6a419e01e563ea3ef",
+      "artist": "Zoo i SFDK",
+      "title": "Sereno",
+      "year": 2021,
+      "videoId": "CV4YTJujOtg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b42a9549f8814ef7a25bb090f85df8b0",
+      "artist": "Oques Grasses",
+      "title": "Bye bye",
+      "year": 2021,
+      "videoId": "scpZBaiAVpc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "326c078a5f3b46bea49b6b3df565ff3d",
+      "artist": "Txarango",
+      "title": "Vola",
+      "year": 2012,
+      "videoId": "u10mICSp0kc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8ab39bcd8ed84b06b114e2e653515699",
+      "artist": "Buhos",
+      "title": "T’he trobat a faltar",
+      "year": 2021,
+      "videoId": "zntUf9fGAJA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8dcb5860322c4e5595bffc05d5b4dc26",
+      "artist": "Txarango",
+      "title": "Esperança",
+      "year": 2014,
+      "videoId": "d3PIfJjTFCs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "4d927d06ddce4cc2a3fa325546b6a1f6",
+      "artist": "Albert Pla",
+      "title": "Papa, jo vull ser torero",
+      "year": 1989,
+      "videoId": "rlXx1jM4hd0",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "cf83e2d57a1844288c586e608d079d53",
+      "artist": "Albert Pla",
+      "title": "Juerga catalana",
+      "year": 2008,
+      "videoId": "umVJNU343T8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "a5846a105d3d4adca5046523f35c8969",
+      "artist": "Brams",
+      "title": "L’últim tirabol",
+      "year": 1992,
+      "videoId": "YORVUCNYeJs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7c0a7b3b34b944afa98a68918fbd8c37",
+      "artist": "Brams",
+      "title": "Vull per a demà",
+      "year": 1995,
+      "videoId": "A68gTUaLTSA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "e42436dd05424954a0f391e37ea7c1ce",
+      "artist": "Brams",
+      "title": "Massana",
+      "year": 1995,
+      "videoId": "mHr7X-r2LQw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "6a925fdb4fbb4ddfa0483a4ca030a843",
+      "artist": "Brams",
+      "title": "El president",
+      "year": 1992,
+      "videoId": "Jqek6XgqzUQ",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "ae1803647fdf444381735c6743d90ece",
+      "artist": "Lax’n’Busto",
+      "title": "La meva terra és el mar",
+      "year": 1998,
+      "videoId": "99H7a0X8dzc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "1a459cc66c8c4673b8cce77bf70937f5",
+      "artist": "Gossos",
+      "title": "Rera teu",
+      "year": 1994,
+      "videoId": "7keiFHwjr0I",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "677353429b5145559154ac11a6cda984",
+      "artist": "Menaix a Truà",
+      "title": "Quan res sembla el que és",
+      "year": 2000,
+      "videoId": "cTaiET_TPY8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "5e81adb46aee42bca6475f5c29d2a062",
+      "artist": "No ’nem bé",
+      "title": "Punts suspensius",
+      "year": 2000,
+      "videoId": "x1ZC__oUxgs",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "c17716e7e1fc4488b5d58e5a861cac5e",
+      "artist": "Els Pets",
+      "title": "Estúpidament feliç",
+      "year": 2001,
+      "videoId": "b8f3u22aJLw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "40e3299aa5ff4cc6973d2876fb8729f7",
+      "artist": "Els Pets",
+      "title": "Vespre",
+      "year": 1989,
+      "videoId": "Vddi77ir_-w",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f93581b0a021461596651ef6795aa81a",
+      "artist": "Sopa de Cabra",
+      "title": "Camins (en directe)",
+      "year": 2002,
+      "videoId": "IU7sIfWi0Nc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "45bb316197f04637b18e67b787245c97",
+      "artist": "Obrint Pas",
+      "title": "Més lluny",
+      "year": 2002,
+      "videoId": "DFcPoZEsHqY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "a6407d74f42d49e99343e2cd51d51219",
+      "artist": "Obrint Pas",
+      "title": "Del sud",
+      "year": 2002,
+      "videoId": "SpNDfCdfQW8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "08568cf900fd4f0db9e04eb5b8c194b3",
+      "artist": "Sopa de Cabra",
+      "title": "Plou i fa sol (en directe)",
+      "year": 2002,
+      "videoId": "ivdhdFSm7Jg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0d1c896084a343dfa7db2c45a9c1156b",
+      "artist": "Macedònia",
+      "title": "Superfashion",
+      "year": 2003,
+      "videoId": "8JnDagjY1Kc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "529477e9c8a8488899c2bf27d0ba0092",
+      "artist": "Joan Manuel Serrat",
+      "title": "Pare",
+      "year": 1973,
+      "videoId": "HZgTQkWublc",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "27c34e60ee3f4a09b5ebf267e40015d5",
+      "artist": "Lluís Llach",
+      "title": "Cal que neixin flors a cada instant",
+      "year": 1968,
+      "videoId": "oo4lLrdpIBg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f93331ad38084f9c93b2503823e35eba",
+      "artist": "Lluís Llach",
+      "title": "Laura",
+      "year": 1977,
+      "videoId": "UCSIgL981Rk",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "64e9c8eab1054e60bc469e908223d93a",
+      "artist": "Lluís Llach",
+      "title": "Venim del nord, venim del sud",
+      "year": 1978,
+      "videoId": "xjp92OCmn3w",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9d015528fb0448d9a41a5483efd5cfb6",
+      "artist": "Joan Manuel Serrat",
+      "title": "El meu carrer",
+      "year": 1970,
+      "videoId": "XsuAsjftkP4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "35c40f8448734b21bddc74c35e461fd6",
+      "artist": "Lluís Llach",
+      "title": "A cavall del vent",
+      "year": 1972,
+      "videoId": "GdAEXN2CH20",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "e6a02295a5174e34a9f4627bd09e051d",
+      "artist": "Raimon",
+      "title": "D’un temps, d’un país",
+      "year": 1964,
+      "videoId": "FsghYGrvBu8",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "1e0bbd6c9d5048cf9642293f037c9511",
+      "artist": "Pau Riba",
+      "title": "Noia de porcellana",
+      "year": 1968,
+      "videoId": "o3MjWuZDagY",
+      "start": 0,
+      "end": 246
+    },
+    {
+      "id": "578003e295b7454f9bb770f056bae99d",
+      "artist": "Marina Rossell",
+      "title": "La presó de Lleida",
+      "year": 1977,
+      "videoId": "-APHIhkNgUA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "220be9f4b92e4cc5be9104f9905dbba6",
+      "artist": "Marina Rossell",
+      "title": "El rossinyol",
+      "year": 1977,
+      "videoId": "9KYJrR0p22I",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "6e95237b716a43f1b82875903425f752",
+      "artist": "Marina Rossell",
+      "title": "Cançó de l’Alguer",
+      "year": 1977,
+      "videoId": "1Drc7tdlGok",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "9e78e674add5417887a18d4c3972b6e5",
+      "artist": "Pau Riba",
+      "title": "Es fa llarg esperar",
+      "year": 1975,
+      "videoId": "BICZwmguwgU",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "dc1c2255a66141748daff9a6b62bc3b1",
+      "artist": "Remei Margarit",
+      "title": "Classe mitja",
+      "year": 1962,
+      "videoId": "l7fvoh1dM_U",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "39261ebfb813442d9026bf8725d13247",
+      "artist": "Miquel Porter",
+      "title": "Les floristes de la Rambla",
+      "year": 1962,
+      "videoId": "ee8BSX3cLUY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "0b5f2755fa98420383cb0de608945f9a",
+      "artist": "Quico Pi de la Serra, Amadeu Casas i Joan Pau Cumellas",
+      "title": "Si els fills de puta volessin no veuríem mai el sol",
+      "year": 2011,
+      "videoId": "3CCVCQXYyvg",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "4054657128c3486db6bb5a0e19e27638",
+      "artist": "Guillermina Motta",
+      "title": "El vestir d’en Pasqual",
+      "year": 1970,
+      "videoId": "bhB8488e6CI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "c414dcc71750402eb3fd85cf22b2eaa5",
+      "artist": "Ara Va de Bo",
+      "title": "El gripau blau",
+      "year": 1974,
+      "videoId": "5HqxTYKI5lw",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "6fbfc1946b57408ea1a927fff6165436",
+      "artist": "Ovidi Montllor",
+      "title": "M’aclame a tu",
+      "year": 1980,
+      "videoId": "jcsSzbDwP0Q",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "7ce4c859c3304a7394910706fae69d9e",
+      "artist": "Ovidi Montllor",
+      "title": "Perquè vull",
+      "year": 1975,
+      "videoId": "mEw74JOZbIo",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "1403703aacca4e2790d4b40d1de0a6e0",
+      "artist": "La Trinca",
+      "title": "La patata",
+      "year": 1976,
+      "videoId": "8fGI4GlwLqY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "44e9f297ce914e4a927456a099eb2358",
+      "artist": "La Trinca",
+      "title": "Mort de gana",
+      "year": 1973,
+      "videoId": "GJ7cOy73k6Q",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "a9bd97f7168b436db986ec43db789b46",
+      "artist": "Tomeu Penya i Adriana Ceballos",
+      "title": "Illes dins d’un riu",
+      "year": 1994,
+      "videoId": "HDYScFwFlSY",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f0a894e7f7244a58b33832622362ddd7",
+      "artist": "Tomeu Penya",
+      "title": "Mallorquins i catalans",
+      "year": 1986,
+      "videoId": "-nHWV-TQjf4",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "800320b4bf1142b89dc067a3e0214387",
+      "artist": "Miki Núñez i The Tyets",
+      "title": "Raquel Sans",
+      "year": 2026,
+      "videoId": "9DvTN17OsWM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "bde9091594e543979f640678de77c648",
+      "artist": "Els Amics de les Arts",
+      "title": "El seu gran hit",
+      "year": 2017,
+      "videoId": "2SmES--zoRA",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b4523add396044b1b731412bf68c8ad6",
+      "artist": "Obeses",
+      "title": "Botifarra amb seques",
+      "year": 2013,
+      "videoId": "J5yCsRV19AE",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8bead619d68b49fd9810401692a8b759",
+      "artist": "Albert Pla",
+      "title": "La vida d’un gat",
+      "year": 1989,
+      "videoId": "_p8XNpR4nsM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "8c4e686905aa45fb95aaee9441d3bcc7",
+      "artist": "Lildami",
+      "title": "M’és igual",
+      "year": 2023,
+      "videoId": "0TJ6ifV8peM",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "f18ef5fd99d945c2a357db5fabff8473",
+      "artist": "Glaucs",
+      "title": "Els teus ulls glaucs",
+      "year": 1996,
+      "videoId": "v3hTLnQhVQI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "44f7a42007394c0bba62d2120df1a36a",
+      "artist": "Pere Tàpias",
+      "title": "La moto",
+      "year": 1979,
+      "videoId": "rO9la7IXIDo",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "942d18568b1b4d9fbd649fd7cd3dda94",
+      "artist": "Duble Buble",
+      "title": "Clava’t",
+      "year": 1986,
+      "videoId": "UxXewNDVRhI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "662490625f5d421ba3f257cd615c55fb",
+      "artist": "Sangtraït",
+      "title": "El senyor de les pedres",
+      "year": 1988,
+      "videoId": "kyvAViBrY7Q",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "55682467cfd74d089aad8c9528760819",
+      "artist": "Obeses",
+      "title": "Regala petons",
+      "year": 2013,
+      "videoId": "xplq_2fy2qI",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "b554e222c5914e909d081096b61ef9f3",
+      "artist": "Àngels Gonyalons i Carlos Gramaje",
+      "title": "Per què he plorat?",
+      "year": 1988,
+      "videoId": "VX3w0Jd_gJ4",
       "start": null,
       "end": null
     }
