@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="150dp"
+    android:viewportWidth="150"
+    android:viewportHeight="150">
+    <!-- Subtle vinyl badge background -->
+    <path
+        android:fillColor="#232732"
+        android:strokeColor="#323846"
+        android:strokeWidth="2"
+        android:pathData="M75,4 A71,71 0,1 0,75 146 A71,71 0,1 0,75 4 Z" />
+    <!-- Tilted smartphone body in warm mustard gold -->
+    <group
+        android:rotation="-18"
+        android:pivotX="75"
+        android:pivotY="75">
+        <path
+            android:fillColor="#E5A93B"
+            android:pathData="M55,28 Q49,28 49,34 L49,116 Q49,122 55,122 L95,122 Q101,122 101,116 L101,34 Q101,28 95,28 Z" />
+        <path
+            android:fillColor="#1A1D24"
+            android:pathData="M55,39 L95,39 L95,105 L55,105 Z" />
+        <path
+            android:fillColor="#1A1D24"
+            android:pathData="M70,33 L80,33 L80,35.2 L70,35.2 Z M72,112 A3,3 0,1 0,78 112 A3,3 0,1 0,72 112 Z" />
+        <!-- Mini vinyl mark on phone screen -->
+        <path
+            android:fillColor="#D1493B"
+            android:pathData="M75,61 A11,11 0,1 0,75 83 A11,11 0,1 0,75 61 Z" />
+        <path
+            android:fillColor="#FAF4E8"
+            android:pathData="M75,68.5 A3.5,3.5 0,1 0,75 75.5 A3.5,3.5 0,1 0,75 68.5 Z" />
+    </group>
+    <!-- Flip motion arrows in vermouth terracotta -->
+    <path
+        android:strokeColor="#D1493B"
+        android:strokeWidth="4.8"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M21,86 C14,58 27,35 47,25 M103,125 C123,115 136,92 129,67" />
+    <path
+        android:fillColor="#D1493B"
+        android:pathData="M42,16 L53,23 L45,33 Z M108,117 L97,127 L111,134 Z" />
+</vector>
